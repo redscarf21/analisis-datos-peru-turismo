@@ -9,10 +9,13 @@
 - 2026-12-03: fase 3. Cuatro preguntas aprobadas y datos limpios: 14 848 filas antes y 13 758 después. 13 pruebas pasan.
 - 2026-12-03: fase 4. Base con dos tablas y seis consultas; cada resultado coincide con pandas. 18 pruebas pasan.
 - 2026-12-03: fase 5. Cuatro gráficos revisados como imagen. El notebook comprueba que los títulos coincidan con los datos.
+- 2026-12-03: fase 6. Conclusiones, limitaciones, README y captura.
 
 ## Pendiente
 
-- Fase 6: conclusiones, README y cierre.
+- Que la persona dueña revise los notebooks y las conclusiones.
+- Etiqueta `v1.0.0`.
+- Probar en otro sistema operativo.
 
 ## Decisiones
 
@@ -31,3 +34,4 @@
 - 2026-12-03: el notebook usa una base en memoria, para no depender de que exista `datos.db`.
 - 2026-12-03: comparar los porcentajes con una tolerancia de 0.05, porque SQL los redondea a un decimal.
 - 2026-12-03: poner los gráficos en `src/graficos.py`, para que el notebook quede más corto.
+- 2026-12-03: la captura muestra una consulta y su resultado reales del notebook, pasados a imagen con Edge.
