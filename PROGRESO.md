@@ -7,10 +7,11 @@
 - 2026-12-03: fase 1. Tres fuentes verificadas y una elegida por la persona dueña. El CSV guardado tiene la misma huella SHA-256 que el publicado.
 - 2026-12-03: fase 2. Notebook de exploración y diccionario de las 29 columnas. Sin nulos ni claves repetidas, y las sumas cuadran. No se cambió ningún dato.
 - 2026-12-03: fase 3. Cuatro preguntas aprobadas y datos limpios: 14 848 filas antes y 13 758 después. 13 pruebas pasan.
+- 2026-12-03: fase 4. Base con dos tablas y seis consultas; cada resultado coincide con pandas. 18 pruebas pasan.
 
 ## Pendiente
 
-- Fase 4: cargar los datos en SQLite y escribir las consultas.
+- Fase 5: gráficos.
 
 ## Decisiones
 
@@ -25,3 +26,6 @@
 - 2026-12-03: comparar años solo con sitios completos, porque el número de sitios cambia.
 - 2026-12-03: excluir de los totales los accesos a Machu Picchu, para no contar dos veces a la misma persona.
 - 2026-12-03: probar con `unittest`, que viene con Python.
+- 2026-12-03: agregar `src/cargar_datos.py`, que no estaba en la ficha, para no repetir la carga en el notebook.
+- 2026-12-03: el notebook usa una base en memoria, para no depender de que exista `datos.db`.
+- 2026-12-03: comparar los porcentajes con una tolerancia de 0.05, porque SQL los redondea a un decimal.
