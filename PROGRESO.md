@@ -10,11 +10,10 @@
 - 2026-12-03: fase 4. Base con dos tablas y seis consultas; cada resultado coincide con pandas. 18 pruebas pasan.
 - 2026-12-03: fase 5. Cuatro gráficos revisados como imagen. El notebook comprueba que los títulos coincidan con los datos.
 - 2026-12-03: fase 6. Conclusiones, limitaciones, README y captura.
+- 2026-12-03: Pull Requests 1 a 7 fusionados. La persona dueña dio el proyecto por terminado y se creó la etiqueta `v1.0.0` en `acc2747`.
 
 ## Pendiente
 
-- Que la persona dueña revise los notebooks y las conclusiones.
-- Etiqueta `v1.0.0`.
 - Probar en otro sistema operativo.
 
 ## Decisiones
