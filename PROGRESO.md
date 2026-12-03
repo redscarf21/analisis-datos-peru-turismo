@@ -5,10 +5,11 @@
 - 2026-12-03: repositorio local y archivos iniciales creados.
 - 2026-12-03: fase 0. Entorno virtual con Python 3.13.15; `pip check` sin conflictos. Un notebook mínimo con pandas, matplotlib y `sqlite3` se ejecutó completo. Se repitió en un clon limpio: la instalación pasa y Jupyter responde.
 - 2026-12-03: fase 1. Tres fuentes verificadas y una elegida por la persona dueña. El CSV guardado tiene la misma huella SHA-256 que el publicado.
+- 2026-12-03: fase 2. Notebook de exploración y diccionario de las 29 columnas. Sin nulos ni claves repetidas, y las sumas cuadran. No se cambió ningún dato.
 
 ## Pendiente
 
-- Fase 2: exploración y diccionario de datos.
+- Fase 3: aprobar las preguntas de análisis y limpiar los datos.
 
 ## Decisiones
 
