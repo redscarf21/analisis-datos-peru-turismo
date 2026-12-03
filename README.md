@@ -17,3 +17,5 @@ python -m venv .venv
 .venv\Scripts\python -m pip install -r requirements.txt
 .venv\Scripts\python -m notebook
 ```
+
+En Windows, clona el proyecto en una carpeta de ruta corta, de menos de 95 caracteres. Con una ruta más larga la instalación puede fallar por el límite de 260 caracteres.
