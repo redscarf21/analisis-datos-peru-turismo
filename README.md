@@ -6,7 +6,7 @@ This is a student project.
 
 ## Estado
 
-En preparación. La fuente está verificada y documentada en [data/README.md](data/README.md). La exploración está en [notebooks/01_exploracion.ipynb](notebooks/01_exploracion.ipynb). La limpieza está descrita en el mismo documento de los datos. Falta el análisis.
+En preparación. La fuente está verificada y documentada en [data/README.md](data/README.md). La exploración está en [notebooks/01_exploracion.ipynb](notebooks/01_exploracion.ipynb). La limpieza está descrita en el mismo documento de los datos. Las consultas están en [src/consultas.sql](src/consultas.sql) y sus resultados en [notebooks/02_analisis.ipynb](notebooks/02_analisis.ipynb). Faltan los gráficos y las conclusiones.
 
 ## Preguntas
 
@@ -27,9 +27,10 @@ python -m venv .venv
 
 En Windows, clona el proyecto en una carpeta de ruta corta, de menos de 95 caracteres. Con una ruta más larga la instalación puede fallar por el límite de 260 caracteres.
 
-## Limpieza y pruebas
+## Limpieza, base de datos y pruebas
 
 ```
 .venv\Scripts\python src/limpieza.py
+.venv\Scripts\python src/cargar_datos.py
 .venv\Scripts\python -m unittest discover -s tests
 ```
