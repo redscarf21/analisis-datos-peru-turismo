@@ -6,7 +6,14 @@ This is a student project.
 
 ## Estado
 
-En preparación. La fuente está verificada y documentada en [data/README.md](data/README.md). La exploración está en [notebooks/01_exploracion.ipynb](notebooks/01_exploracion.ipynb). Faltan la limpieza y el análisis.
+En preparación. La fuente está verificada y documentada en [data/README.md](data/README.md). La exploración está en [notebooks/01_exploracion.ipynb](notebooks/01_exploracion.ipynb). La limpieza está descrita en el mismo documento de los datos. Falta el análisis.
+
+## Preguntas
+
+1. ¿Cómo cambiaron las visitas por año entre 2011 y 2025, y en qué año volvieron al nivel de 2019, si volvieron?
+2. ¿Qué meses concentran más visitas, y cambia entre nacionales y extranjeros?
+3. ¿Qué parte de las visitas se concentra en pocos sitios y departamentos, y cuánto pesa Machu Picchu?
+4. ¿Cómo cambió la proporción de extranjeros por departamento entre 2019 y 2025?
 
 ## Preparar el entorno
 
@@ -19,3 +26,10 @@ python -m venv .venv
 ```
 
 En Windows, clona el proyecto en una carpeta de ruta corta, de menos de 95 caracteres. Con una ruta más larga la instalación puede fallar por el límite de 260 caracteres.
+
+## Limpieza y pruebas
+
+```
+.venv\Scripts\python src/limpieza.py
+.venv\Scripts\python -m unittest discover -s tests
+```

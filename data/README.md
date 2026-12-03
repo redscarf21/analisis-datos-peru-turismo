@@ -62,3 +62,30 @@ Se genera en `notebooks/01_exploracion.ipynb`. Las descripciones siguen el dicci
 | TOTAL_NOPAGANTES | entero | Total de visitantes no pagantes | 0.0% | 0 |
 | TOTAL | entero | Total de visitantes | 0.0% | 487 |
 | TIPO_cat_cod | texto | Tipo de categoría recodificado | 0.0% | Sitio Arqueológico |
+
+## Limpieza
+
+`python src/limpieza.py` lee el archivo original y genera `processed/visitas.csv`, en UTF-8 y separado por comas.
+
+| | Antes | Después |
+|---|---|---|
+| Filas | 14 848 | 13 758 |
+| Columnas | 29 | 12 |
+
+Las 1 090 filas que salen son de 2007 a 2010 y de 2026. No se quita ninguna otra.
+
+| Problema | Qué se hizo |
+|---|---|
+| Codificación Windows-1252 | Se lee con esa codificación y se guarda en UTF-8 |
+| Códigos que pierden el cero inicial | Se leen como texto |
+| Primeros años con muy pocos sitios y 2026 incompleto | Se usa de 2011 a 2025 |
+| Tres grafías de Machu Picchu y «Iinka» | Se unifican en `sitio`; el nombre de la fuente queda en `sitio_original` |
+| Accesos a Machu Picchu aparte del parque | Se marcan con `acceso_machu_picchu` para excluirlos de los totales |
+| Ceros sin explicación | Se conservan. `mes_en_cero` marca los meses sin nacionales ni extranjeros |
+| Número de sitios que cambia | Para comparar años se usan los sitios con los 12 meses en cada año |
+| Valores muy altos | Se revisaron y se conservan |
+| Nulos, duplicados y totales que no cuadran | No hay. El script se detiene si aparecen |
+
+En todo el período hay 24 sitios completos, que suman el 94,0 % de las visitas sin contar los accesos. La regla deja fuera sitios conocidos como Nazca, que en 2020 solo tiene 3 meses. Excluir los accesos puede dejar fuera a personas que no se cuentan en el parque.
+
+Los dos nombres de Huchuy Qosco no se unieron, porque uno indica un ingreso y la fuente no aclara si es lo mismo.
