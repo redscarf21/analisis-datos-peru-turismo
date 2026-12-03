@@ -6,7 +6,7 @@ This is a student project.
 
 ## Estado
 
-En preparación. La fuente está verificada y documentada en [data/README.md](data/README.md). La exploración está en [notebooks/01_exploracion.ipynb](notebooks/01_exploracion.ipynb). La limpieza está descrita en el mismo documento de los datos. Las consultas están en [src/consultas.sql](src/consultas.sql) y sus resultados en [notebooks/02_analisis.ipynb](notebooks/02_analisis.ipynb). Faltan los gráficos y las conclusiones.
+En preparación. La fuente está verificada y documentada en [data/README.md](data/README.md). La exploración está en [notebooks/01_exploracion.ipynb](notebooks/01_exploracion.ipynb). La limpieza está descrita en el mismo documento de los datos. Las consultas están en [src/consultas.sql](src/consultas.sql) y sus resultados en [notebooks/02_analisis.ipynb](notebooks/02_analisis.ipynb). Los gráficos están en `reports/figuras`. Faltan las conclusiones.
 
 ## Preguntas
 
