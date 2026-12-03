@@ -1,12 +1,12 @@
-# Análisis de datos abiertos de Perú
+# Visitantes a sitios arqueológicos del Perú
 
-An analysis of Peruvian open data using Python, pandas and SQL.
-The dataset has not been chosen yet.
+An analysis of visitors to archaeological sites in Peru using Python, pandas and SQL.
+The data is published by the Ministry of Culture as open data.
 This is a student project.
 
 ## Estado
 
-En preparación. Falta elegir y verificar la fuente de datos.
+En preparación. La fuente está verificada y documentada en [data/README.md](data/README.md). Falta el análisis.
 
 ## Preparar el entorno
 
