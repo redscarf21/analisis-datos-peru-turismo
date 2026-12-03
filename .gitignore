@@ -1,0 +1,15 @@
+# Entorno de Python
+.venv/
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Base que se regenera desde los datos limpios
+datos.db
+
+# Sistema y editor
+.DS_Store
+Thumbs.db
+.vscode/
