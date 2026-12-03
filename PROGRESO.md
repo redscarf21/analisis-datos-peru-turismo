@@ -6,10 +6,11 @@
 - 2026-12-03: fase 0. Entorno virtual con Python 3.13.15; `pip check` sin conflictos. Un notebook mínimo con pandas, matplotlib y `sqlite3` se ejecutó completo. Se repitió en un clon limpio: la instalación pasa y Jupyter responde.
 - 2026-12-03: fase 1. Tres fuentes verificadas y una elegida por la persona dueña. El CSV guardado tiene la misma huella SHA-256 que el publicado.
 - 2026-12-03: fase 2. Notebook de exploración y diccionario de las 29 columnas. Sin nulos ni claves repetidas, y las sumas cuadran. No se cambió ningún dato.
+- 2026-12-03: fase 3. Cuatro preguntas aprobadas y datos limpios: 14 848 filas antes y 13 758 después. 13 pruebas pasan.
 
 ## Pendiente
 
-- Fase 3: aprobar las preguntas de análisis y limpiar los datos.
+- Fase 4: cargar los datos en SQLite y escribir las consultas.
 
 ## Decisiones
 
@@ -19,3 +20,8 @@
 - 2026-12-03: usar Visitantes a sitios arqueológicos, del Ministerio de Cultura, por su licencia ODC-BY y su código de departamento, que permite una segunda tabla.
 - 2026-12-03: subir el CSV original, porque la licencia lo permite y el portal bloquea las descargas por consola.
 - 2026-12-03: excluir `data/raw` de la conversión de saltos de línea, para que la huella no cambie.
+- 2026-12-03: analizar de 2011 a 2025, porque antes hay muy pocos sitios y 2026 está incompleto.
+- 2026-12-03: conservar los ceros y marcar los meses en cero, porque la fuente no dice qué significan.
+- 2026-12-03: comparar años solo con sitios completos, porque el número de sitios cambia.
+- 2026-12-03: excluir de los totales los accesos a Machu Picchu, para no contar dos veces a la misma persona.
+- 2026-12-03: probar con `unittest`, que viene con Python.
