@@ -31,5 +31,6 @@ En Windows, clona el proyecto en una carpeta de ruta corta, de menos de 95 carac
 
 ```
 .venv\Scripts\python src/limpieza.py
+.venv\Scripts\python src/cargar_datos.py
 .venv\Scripts\python -m unittest discover -s tests
 ```
