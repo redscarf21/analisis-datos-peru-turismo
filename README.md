@@ -6,7 +6,7 @@ This is a student project.
 
 ## Estado
 
-En preparación. La fuente está verificada y documentada en [data/README.md](data/README.md). Falta el análisis.
+En preparación. La fuente está verificada y documentada en [data/README.md](data/README.md). La exploración está en [notebooks/01_exploracion.ipynb](notebooks/01_exploracion.ipynb). Faltan la limpieza y el análisis.
 
 ## Preparar el entorno
 
